@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+- 🔭 This is my github page where I upload projects.
+- 🌱 Learning data science in progress  
+- ⚡ Fun fact: this is my *first* github experience 
+
 <!--
 **markob-design/markob-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
